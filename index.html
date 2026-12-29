@@ -1,0 +1,179 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#10283f">
+  <meta name="description" content="Información del Sorteo Especial Pro-Cursillo de Esquí en Benasque.">
+  <title>Sorteo Pro-Cursillo de Esquí</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --ink: #17324a;
+      --muted: #52677a;
+      --pink: #c74772;
+      --paper: #f5f8fb;
+      --line: #dce5ed;
+      --white: #fff;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Arial, sans-serif;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      color: var(--ink);
+      background: var(--paper);
+      font-size: 17px;
+      line-height: 1.5;
+      -webkit-text-size-adjust: 100%;
+    }
+    .hero {
+      position: relative;
+      overflow: hidden;
+      color: var(--white);
+      padding: max(42px, env(safe-area-inset-top)) 22px 38px;
+      background: linear-gradient(145deg, #10283f, #244c69 72%, #477790);
+    }
+    .hero::after {
+      content: "";
+      position: absolute;
+      width: 240px;
+      height: 240px;
+      right: -100px;
+      top: -98px;
+      border: 1px solid rgba(255,255,255,.24);
+      border-radius: 50%;
+      box-shadow: 0 0 0 24px rgba(255,255,255,.05), 0 0 0 50px rgba(255,255,255,.04);
+    }
+    .hero-inner, main, footer { width: min(100%, 720px); margin-inline: auto; }
+    .eyebrow {
+      display: inline-block;
+      margin: 0 0 12px;
+      padding: 5px 11px;
+      border: 1px solid rgba(255,255,255,.42);
+      border-radius: 999px;
+      font-size: .78rem;
+      font-weight: 700;
+      letter-spacing: .04em;
+      text-transform: uppercase;
+    }
+    h1 { max-width: 560px; margin: 0; font-size: clamp(2rem, 9vw, 3.2rem); line-height: 1.04; letter-spacing: -.035em; }
+    .hero p { max-width: 520px; margin: 15px 0 0; color: #e6f0f7; font-size: 1.05rem; }
+    main { padding: 18px 16px 30px; }
+    .price-card {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 14px;
+      margin-top: -1px;
+      padding: 17px 19px;
+      border-radius: 18px;
+      background: var(--white);
+      box-shadow: 0 8px 26px rgba(16,40,63,.09);
+    }
+    .price-card span { color: var(--muted); font-weight: 650; }
+    .price { color: var(--pink); font-size: 2rem; font-weight: 800; white-space: nowrap; }
+    .section-title { margin: 27px 4px 11px; font-size: 1.15rem; }
+    .prizes { display: grid; grid-template-columns: 1fr; gap: 12px; }
+    .card {
+      padding: 18px;
+      border: 1px solid var(--line);
+      border-radius: 16px;
+      background: var(--white);
+    }
+    .card h3 { margin: 0 0 7px; font-size: 1.08rem; }
+    .card p { margin: 0; color: var(--muted); }
+    .tag {
+      display: inline-block;
+      margin-bottom: 10px;
+      padding: 4px 9px;
+      border-radius: 999px;
+      color: #8e3151;
+      background: #faeaf0;
+      font-size: .76rem;
+      font-weight: 750;
+    }
+    .cash { color: var(--pink); font-size: 1.7rem; font-weight: 800; }
+    .details { display: grid; gap: 0; }
+    .detail {
+      display: grid;
+      grid-template-columns: 86px 1fr;
+      gap: 12px;
+      padding: 13px 3px;
+      border-bottom: 1px solid var(--line);
+    }
+    .detail strong { color: var(--muted); font-size: .92rem; }
+    .notice {
+      margin-top: 21px;
+      padding: 15px 16px;
+      border-left: 4px solid var(--pink);
+      border-radius: 10px;
+      background: #fff;
+      color: var(--muted);
+      font-size: .92rem;
+    }
+    .notice strong { color: var(--ink); }
+    footer { padding: 0 20px max(24px, env(safe-area-inset-bottom)); color: var(--muted); font-size: .82rem; }
+    footer a { color: var(--ink); overflow-wrap: anywhere; }
+    @media (min-width: 600px) {
+      .hero { padding-inline: 32px; }
+      main { padding: 22px 24px 36px; }
+      .prizes { grid-template-columns: 1fr 1fr; }
+      footer { padding-inline: 28px; }
+    }
+    @media (prefers-reduced-motion: reduce) { *, *::before, *::after { scroll-behavior: auto !important; } }
+  </style>
+</head>
+<body>
+  <header class="hero">
+    <div class="hero-inner">
+      <p class="eyebrow">Benasque · Cerler</p>
+      <h1>Sorteo Especial<br>Pro-Cursillo de Esquí</h1>
+      <p>Un premio para disfrutar de la nieve o elegir dinero.</p>
+    </div>
+  </header>
+
+  <main>
+    <div class="price-card" aria-label="Precio de participación: 3 euros">
+      <span>Precio por participación</span>
+      <strong class="price">3 €</strong>
+    </div>
+
+    <h2 class="section-title">Premio a elegir</h2>
+    <section class="prizes" aria-label="Premios">
+      <article class="card">
+        <span class="tag">Opción A</span>
+        <h3>Pack de esquí para 1 persona</h3>
+        <p>5 noches en Benasque con alojamiento y media pensión, comidas en pistas, forfaits de Cerler, cursillo, alquiler de material y seguro de accidentes.</p>
+        <p style="margin-top:10px"><strong>Temporada 2027-2028.</strong> No válido en Navidad, Carnaval ni Semana Santa.</p>
+      </article>
+      <article class="card">
+        <span class="tag">Opción B</span>
+        <h3>Premio en dinero</h3>
+        <p class="cash">400 €</p>
+      </article>
+    </section>
+
+    <h2 class="section-title">Datos del sorteo</h2>
+    <section class="card details" aria-label="Información del sorteo">
+      <div class="detail"><strong>Lugar</strong><span>Benasque</span></div>
+      <div class="detail"><strong>Sorteo</strong><span>Ante notario</span></div>
+      <div class="detail"><strong>Resultado</strong><span>El número ganador se publicará desde el 5 de abril de 2027.</span></div>
+      <div class="detail"><strong>Web</strong><span><a href="https://www.viajesnovaesqui.com">viajesnovaesqui.com</a></span></div>
+    </section>
+
+    <h2 class="section-title">Bizum</h2>
+    <section class="card" aria-label="Contacto Bizum">
+      <p style="margin:0;color:var(--muted)">+34 662 536 556</p>
+      <p style="margin:8px 0 0;color:var(--muted);font-size:.92rem">Confirma con la persona organizadora antes de pagar. Esta página no procesa pagos.</p>
+    </section>
+
+    <aside class="notice">
+      <strong>Página informativa.</strong> Aquí no se venden participaciones ni se reciben pagos. Consulta las bases oficiales con la persona organizadora antes de participar. Participación sujeta a los requisitos de edad y demás condiciones aplicables.
+    </aside>
+  </main>
+
+  <footer>
+    Información resumida del boleto del Sorteo Especial Pro-Cursillo Esquí. Revisa las condiciones completas con la organización.
+  </footer>
+</body>
+</html>
